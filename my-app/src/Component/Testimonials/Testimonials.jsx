@@ -5,12 +5,15 @@ import quotes from "../../imgs/bg-quotes.png";
 // eslint-disable-next-line no-unused-vars
 import { motion } from "framer-motion"
 import {SlidLeft} from "../../Component/variants"
+import testi1  from "../../imgs/testimonilas-1.jpg"
+import testi2  from "../../imgs/testimonilas-2.jpg"
+import testi3  from "../../imgs/testimonilas-3.jpg"
 //
 export default function Testimonials() {
 const [testiData , setTestiData] =  useState([
     {
         id:1,
-        image:"testimonilas-1.jpg",
+        image:testi1,
         name:"Nikolas Brooten",
         position:"Sales Manager",
         pra:"Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor.",
@@ -19,7 +22,7 @@ const [testiData , setTestiData] =  useState([
     },
     {
         id:2,
-        image:"testimonilas-2.jpg",
+        image:testi2,
         name:"Cory Zamora",
         position:"Marketing Specialist",
         pra:"Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor.",
@@ -28,7 +31,7 @@ const [testiData , setTestiData] =  useState([
     },
     {
         id:3,
-        image:"testimonilas-3.jpg",
+        image:testi3,
         name:"Jackie Sanders",
         position:"Investment Planner",
         pra:"Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor.",
@@ -51,7 +54,7 @@ const [testiData , setTestiData] =  useState([
         whileInView={"visible"}
         viewport={{ once: true }}
         className="box z-10 bg-[#21293c] p-[30px] shadow-lg group" key={item.id}>
-        <img className="rounded-full w-[90px] mb-3" src={`/src/imgs/${item.image}`} alt="" />
+        <img className="rounded-full w-[90px] mb-3" src={item.image} alt="" />
         <h1 className="text-white text-[22px] group-hover:text-mainColor transition-all duration-100" >{item.name}</h1>
         <p className="mt-2 text-[#777] ">{item.position}</p>
         <p className="font-[300] mt-3 mb-4 max-w-[300px] text-[#ddd]" >{item.pra}</p>
